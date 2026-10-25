@@ -1,0 +1,8 @@
+frontend/README.txt
+backend/app.py
+backend/risk_engine.py
+backend/requirements.txt
+backend/templates/index.html
+backend/static/app.js
+backend/static/style.css
+database/atm.db is created automatically when the server starts.
